@@ -17,7 +17,7 @@ from agent_framework import (
 )
 from agent_framework.azure import AzureOpenAIChatClient
 
-from azure_client import chat_client
+from infra.azure_client import chat_client
 
 @chat_middleware
 async def security_filter_middleware(
